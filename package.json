@@ -1,0 +1,7 @@
+{
+  "name": "secret-snitch",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": { "secret-snitch": "cli.js" },
+  "description": "Scan git repos for leaked secrets, API keys, tokens, and passwords — 70+ provider patterns"
+}
